@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pixvoxa",
+  "displayName": "PixVoxa Toolkit",
+  "version": "1.0.0",
+  "description": "Prepare product photos, update only changed lines in multilingual dubs, and turn PPTX files into versioned HTML presentations in one PixVoxa project.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Mira AI Limited",
+    "email": "hello@pixvoxa.com",
+    "url": "https://pixvoxa.com"
+  },
+  "homepage": "https://pixvoxa.com/en/mcp",
+  "keywords": ["ecommerce", "product-photography", "image-editing", "dubbing", "video-localization", "pptx", "presentations"],
+  "skills": "./skills/",
+  "suggestedPrompts": [
+    "Quote one white-background product image and a transparent cutout for the first SKU in my catalog.",
+    "Compare the new subtitles with my saved product demo and quote only the changed Spanish lines.",
+    "Inspect my launch PPTX and quote an HTML presentation with a new cover, keeping the original slide text."
+  ],
+  "license": "MIT"
+}
